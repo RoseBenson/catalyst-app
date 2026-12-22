@@ -1,0 +1,16 @@
+{
+  "name": "Catalyst",
+  "short_name": "Catalyst",
+  "description": "An open-world science discovery game. Explore a research archipelago, scan and catalogue living things, run experiments. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#D9EEE8",
+  "theme_color": "#0B5D63",
+  "icons": [
+    { "src": "src/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "src/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "src/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

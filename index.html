@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'">
+<meta name="theme-color" content="#0B5D63">
+<meta name="description" content="Catalyst: a calm, original open-world science game. Explore a living research archipelago, scan and catalogue what you find, and run real experiments. Runs on this device with no sign-up.">
+<title>Catalyst</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="src/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="src/icon-192.png">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="bar" id="bar" role="banner"></header>
+<main id="main" tabindex="-1"><p class="boot">Loading Catalyst&hellip;</p></main>
+<nav class="dock" id="dock" aria-label="Main"></nav>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<noscript><p class="boot">Catalyst needs JavaScript to run. It works entirely on this device.</p></noscript>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
