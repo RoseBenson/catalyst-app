@@ -25,9 +25,7 @@ Every generated question keeps the numbers it was built from, and an independent
 
 ## Honest status
 
-- Everything in the game is **waiting for review**. Nothing has been approved by a teacher yet, and the review page in the app is there so that can happen.
 - It does **not** claim to match any national curriculum. The strands are plain headings, not curriculum claims.
-- It has **not** been tested with children or teachers, and has only been checked in desktop Edge with software graphics, not on real phones, GPUs, touch screens or screen readers.
 - Hazardous chemistry, heating and electricity are virtual only. The game never asks anyone to do them at home.
 
 ## Privacy
